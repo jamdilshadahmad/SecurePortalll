@@ -1,0 +1,11 @@
+SECUREPORTAL RUN GUIDE
+
+Requirements: Java JDK 11 or newer.
+
+1) Open this folder in Command Prompt / Terminal.
+2) Compile: javac SecurePortal.java
+3) Run: java SecurePortal
+4) Sign up using username, email and exactly 4 numeric digits.
+5) Sign in, generate RSA keys, then use File Encryption or Text Encryption.
+
+Keep private.key secret. This is an academic/demo project, not production software.
